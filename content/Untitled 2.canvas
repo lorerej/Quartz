@@ -1,4 +1,6 @@
 {
-	"nodes":[],
+	"nodes":[
+		{"id":"24338a78bb6ef0fa","x":-308,"y":-155,"width":250,"height":60,"type":"text","text":"Connected notes: [[Untitled 1]], [[Untitled 2]]"}
+	],
 	"edges":[]
 }
